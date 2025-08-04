@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="wel">Welcome</h1>
+    <button onclick="change()">click</button>
+</body>
+<script>
+    var a=document.getElementById("wel")
+    //console.log(a)
+    function change(){
+        if(a.textContent=="Welcome"){
+            a.textContent="Thank you"
+        }
+        else if(a.textContent=="Thank you"){
+            a.textContent="Welcome"
+        }
+    }
+</script>
+
+</html>

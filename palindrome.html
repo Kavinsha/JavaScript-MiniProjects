@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return palindrome()">
+        <h2>Enter the text:</h2>
+        <input type="text" id="tex" placeholder="your text">
+        <button type="submit">check</button>
+        <p id="res"></p>
+    </form>
+</body>
+<script>
+    function palindrome(){
+        var a=document.getElementById("tex").value       
+        var b=a.split("").reverse().join("")
+        if(a==b){
+            var ans="IS A PALINDROME"
+            document.getElementById("res").textContent=ans
+        }
+        else if(a!=b){
+            var ans="NOT A PALINDROME"
+            document.getElementById("res").textContent=ans
+        }
+        
+        return false
+    }
+</script>
+</html>

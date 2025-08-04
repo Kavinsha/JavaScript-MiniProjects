@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Guess the number between 0 to 9</h1>
+    <input type="text" id="num">
+    <button onclick="check()">Check</button>
+    
+    <h3>The random value is:<span id="val"></span></h3>
+    <h3>Your score:<span id="score">10</span></h3>
+    <h3 id="res"></h3>
+</body>
+<script>
+    let score=10
+    function check(){
+        var num=Number(document.getElementById("num").value)
+        var a=Math.random()
+        var b=Math.floor((a*10))
+        document.getElementById("val").textContent=b
+        
+        var sc=Number(document.getElementById("score"))
+        if(num===b){
+            document.getElementById("res").textContent="You won!"
+        }
+        else{
+            document.getElementById("res").textContent="You loose!"
+            score--
+        }
+        document.getElementById("score").textContent=score
+    }
+</script>
+    
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form onsubmit="return multiply()">
+        <h2>Number 1:</h2>
+        <input type="number" id="n1" name="num1" placeholder="num1">
+        <h2>Number 2:</h2>
+        <input type="number"  id="n2" name="num2" placeholder="num2"><br><br>
+        <button type="submit">calculate</button>
+        <p id="res"></p>
+    </form>
+    
+</body>
+<script>
+    
+    function multiply(){
+        var a1=document.getElementById("n1")
+        var a2=document.getElementById("n2")
+        var mul=Number(a1.value)*Number(a2.value)
+        document.getElementById("res").textContent=mul
+        return false
+    }
+    
+</script>
+</html>
